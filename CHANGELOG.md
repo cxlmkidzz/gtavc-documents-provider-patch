@@ -1,3 +1,9 @@
+## [1.0.0-dev.4](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* add gtavc patches-bundle.png and sync patches-bundle.json ([187b18f](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/187b18f1c8d4b09053af46eada6edb5d93d69c26))
+
 ## [1.0.0-dev.3](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-31)
 
 ### ✨ New Features

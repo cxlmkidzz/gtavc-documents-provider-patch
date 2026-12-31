@@ -1,3 +1,15 @@
+## 1.0.0 (2026-12-31)
+
+### ✨ New Features
+
+* **extension:** add gtavc AppDataDocumentsProvider ([818e414](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/818e414cdd6e8e868cbfdd27544fc4ceedddd920))
+* **extension:** add gtavc AppDataDocumentsProvider ([64c7bf4](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/64c7bf406f882f2232f5a29b7025aed4ddfb44f3))
+* **patches:** add gtavc DocumentsProvider patch [skip ci] ([524cfae](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/524cfaec69d6319efe645f54313edcecc873232d))
+
+### 🐛 Bug Fixes
+
+* add gtavc patches-bundle.png and sync patches-bundle.json ([187b18f](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/187b18f1c8d4b09053af46eada6edb5d93d69c26))
+
 ## [1.0.0-dev.4](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-31)
 
 ### 🐛 Bug Fixes

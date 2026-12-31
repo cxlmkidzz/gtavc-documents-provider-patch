@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-31)
+
+### ✨ New Features
+
+* **extension:** add gtavc AppDataDocumentsProvider ([818e414](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/818e414cdd6e8e868cbfdd27544fc4ceedddd920))
+
 ## [1.0.0-dev.2](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-31)
 
 ### ✨ New Features

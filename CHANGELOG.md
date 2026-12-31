@@ -1,3 +1,9 @@
+## 1.0.0-dev.1 (2026-12-31)
+
+### ✨ New Features
+
+* **patches:** add gtavc DocumentsProvider patch [skip ci] ([524cfae](https://github.com/cxlmkidzz/gtavc-documents-provider-patch/commit/524cfaec69d6319efe645f54313edcecc873232d))
+
 ## [1.0.2](https://github.com/cxlmkidzz/gtasa-documents-provider-patch/compare/v1.0.1...v1.0.2) (2026-12-27)
 
 ### 🐛 Bug Fixes

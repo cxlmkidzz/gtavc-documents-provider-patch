@@ -1,13 +1,13 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.2** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.1** (`dev`) · **1 patch** across **1 app** · back to [README](README.md)
 
 ---
 
-## GTA: San Andreas (com.rockstargames.gtasa)
+## GTA: Vice City (com.rockstargames.gtavc)
 
 | Patch | Details |
 |---|---|
-| **Add documents provider** | Adds a documents provider so GTA: San Andreas data, OBB, and private app folders can be accessed from the system file manager. |
+| **Add documents provider** | Adds a documents provider so GTA: Vice City data, OBB, and private app folders can be accessed from the system file manager. |
 
 ---

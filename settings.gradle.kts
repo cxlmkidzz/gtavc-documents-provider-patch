@@ -1,4 +1,4 @@
-rootProject.name = "gtasa-documents-provider-patch"
+rootProject.name = "gtavc-documents-provider-patch"
 
 pluginManagement {
     repositories {

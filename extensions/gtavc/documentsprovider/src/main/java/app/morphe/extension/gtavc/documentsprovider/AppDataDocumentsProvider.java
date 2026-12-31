@@ -1,4 +1,4 @@
-package app.morphe.extension.gtasa.documentsprovider;
+package app.morphe.extension.gtavc.documentsprovider;
 
 import android.content.Context;
 import android.content.pm.ApplicationInfo;

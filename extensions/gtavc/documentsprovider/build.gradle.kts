@@ -1,5 +1,5 @@
 extension {
-    name = "extensions/gtasa/documentsprovider.mpe"
+    name = "extensions/gtavc/documentsprovider.mpe"
 }
 
 android {

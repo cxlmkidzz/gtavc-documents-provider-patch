@@ -1,4 +1,4 @@
-package app.morphe.patches.gtasa.documentsprovider
+package app.morphe.patches.gtavc.documentsprovider
 
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.PatchException
@@ -7,7 +7,7 @@ import app.morphe.patcher.patch.resourcePatch
 import org.w3c.dom.Element
 
 private const val PROVIDER_CLASS =
-    "app.morphe.extension.gtasa.documentsprovider.AppDataDocumentsProvider"
+    "app.morphe.extension.gtavc.documentsprovider.AppDataDocumentsProvider"
 
 private val documentsProviderManifestPatch = resourcePatch {
     execute {
@@ -54,20 +54,20 @@ private val documentsProviderManifestPatch = resourcePatch {
 @Suppress("unused")
 val documentsProviderPatch = bytecodePatch(
     name = "Add documents provider",
-    description = "Adds a documents provider so GTA: San Andreas data, OBB, and private app folders can be accessed from the system file manager.",
+    description = "Adds a documents provider so GTA: Vice City data, OBB, and private app folders can be accessed from the system file manager.",
     default = true,
 ) {
-    // Classic GTA: San Andreas package name.
-    // For Definitive Edition, swap packageName to "com.rockstargames.gtasa.de" and name to "GTA: SA – Definitive".
+    // Classic GTA: Vice City package name.
+    // For Definitive Edition, swap packageName to "com.rockstargames.gtavc.de" and name to "GTA: VC – Definitive".
     // Or remove compatibleWith(...) entirely to use this patch on any APK package.
     compatibleWith(
         Compatibility(
-            packageName = "com.rockstargames.gtasa",
-            name = "GTA: San Andreas",
+            packageName = "com.rockstargames.gtavc",
+            name = "GTA: Vice City",
         )
     )
 
     dependsOn(documentsProviderManifestPatch)
 
-    extendWith("extensions/gtasa/documentsprovider.mpe")
+    extendWith("extensions/gtavc/documentsprovider.mpe")
 }

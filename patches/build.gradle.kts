@@ -14,12 +14,12 @@ group = "io.github.cxlmkidzz"
 
 patches {
     about {
-        name = "GTA: SA DocumentsProvider Patch"
-        description = "DocumentsProvider patch for classic GTA: San Andreas (com.rockstargames.gtasa)"
-        source = "https://github.com/cxlmkidzz/gtasa-documents-provider-patch"
+        name = "GTA: VC DocumentsProvider Patch"
+        description = "DocumentsProvider patch for classic GTA: Vice City (com.rockstargames.gtavc)"
+        source = "https://github.com/cxlmkidzz/gtavc-documents-provider-patch"
         author = "cxlmkidzz"
-        contact = "https://github.com/cxlmkidzz/gtasa-documents-provider-patch/issues"
-        website = "https://github.com/cxlmkidzz/gtasa-documents-provider-patch"
+        contact = "https://github.com/cxlmkidzz/gtavc-documents-provider-patch/issues"
+        website = "https://github.com/cxlmkidzz/gtavc-documents-provider-patch"
         license = "GPLv3"
     }
 }
